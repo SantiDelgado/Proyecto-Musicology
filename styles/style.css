@@ -21,3 +21,26 @@ body {
 h1, h2, h3, button{
     font-family: "Oswald", sans-serif;
 }
+
+
+header {
+    background-color: var(--Gris-oscuro);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between; /* Empuja A a la izquierda y B a la derecha */
+    align-items: center;            /* Los centra verticalmente en los 80px de alto */
+}
+
+.logo{
+    height: 45px;
+    display: block; /* Evita que se agregue un espacio debajo de la imagen para centrar
+                        correctamente */
+}
+
+.lupa{
+    height: 24px;
+    display: block; /* Evita que se agregue un espacio debajo de la imagen para centrar
+                        correctamente */
+    cursor: pointer; /* Cambia el cursor al pasar por encima por la mano para indicar
+                        que es clickeable*/
+}
