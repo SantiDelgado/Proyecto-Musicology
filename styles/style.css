@@ -44,3 +44,44 @@ header {
     cursor: pointer; /* Cambia el cursor al pasar por encima por la mano para indicar
                         que es clickeable*/
 }
+
+.hero {
+    background-image: url('../assets/images/background.png');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Empuja el contenido hacia abajo */
+    padding-left: 60px; /* Agrega espacio a la izquierda del contenido */
+    padding-right: 60px; /* Agrega espacio a la derecha del contenido */
+    padding-bottom: 40px; /* Agrega espacio en la parte inferior del contenido */
+    color: var(--Blanco);
+}
+
+.hero-content {
+    max-width: 500px; /* Limita el ancho del contenido para que el parrafo haga salto de linea */
+}
+
+.hero-content h1 {
+    font-size: 100px;
+    font-weight: 300; /* Ajusta el grosor de la fuente */
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--Naranja-vibrante);
+    color: var(--Blanco);
+    font-family: Oswald, sans-serif;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 4px;
+}
