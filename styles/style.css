@@ -85,3 +85,52 @@ header {
     font-size: 18px;
     border-radius: 4px;
 }
+
+
+.dance-tour {
+    background-color: var(--Naranja-vibrante);
+    color: var(--Blanco);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.dance-tour-container{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.dance-tour h2{
+    font-size: 60px;
+    font-weight: 500; /* Ajusta el grosor de la fuente */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.dance-tour p{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.tour-card{
+    width: 300px;
+}
+
+.tour-card img{
+    width: 100%;
+    display: block;
+}
+
+.card-info{
+    background-color: var(--Gris-oscuro);
+    padding: 20px;
+    text-align: center;
+
+}
