@@ -84,8 +84,10 @@ header {
     padding: 15px 30px;
     font-size: 18px;
     border-radius: 4px;
+    cursor: pointer;
 }
 
+/*parte de la seccion dance tour*/
 
 .dance-tour {
     background-color: var(--Naranja-vibrante);
@@ -132,5 +134,75 @@ header {
     background-color: var(--Gris-oscuro);
     padding: 20px;
     text-align: center;
+}
 
+/*parte de la seccion pricing*/
+
+
+.pricing{
+    background-color: var(--Gris-oscuro);
+    color:var(--Blanco);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.pricing-container{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.pricing h2{
+    font-size: 60px;
+    font-weight: 500; /* Ajusta el grosor de la fuente */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pricing p{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pricing-cards-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.pricing-card{
+    width: 260px;
+    background-color: var(--Naranja-vibrante);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.pricing-card img{
+    width: 90px;
+    margin: 50px auto;
+    display: block;
+}
+
+.pricing h3{
+    font-size: 30px;
+    font-weight: 500; /* Ajusta el grosor de la fuente */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pricing-info{
+    background-color: var(--Naranja-vibrante);
+    padding: 15px;
+    text-align: center;
+}
+
+.pricing-info .hero-button{
+    background-color: var(--Gris-oscuro);
+    color: var(--Blanco);
+    width: 100%;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
 }
