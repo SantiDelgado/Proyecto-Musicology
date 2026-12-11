@@ -18,7 +18,11 @@ body {
     font-family: "Montserrat", sans-serif;
 }
 
-h1, h2, h3, button{
+h1{
+    font-family: "Montserrat", sans-serif;
+}
+
+ h2, h3, button{
     font-family: "Oswald", sans-serif;
 }
 
@@ -49,23 +53,23 @@ header {
     background-image: url('../assets/images/background.png');
     background-size: cover;
     background-position: center;
-    height: 80vh;
+    height: 92vh;
     display: flex;
     flex-direction: column;
     justify-content: flex-end; /* Empuja el contenido hacia abajo */
     padding-left: 60px; /* Agrega espacio a la izquierda del contenido */
     padding-right: 60px; /* Agrega espacio a la derecha del contenido */
-    padding-bottom: 40px; /* Agrega espacio en la parte inferior del contenido */
+    padding-bottom: 70px; /* Agrega espacio en la parte inferior del contenido */
     color: var(--Blanco);
 }
 
 .hero-content {
-    max-width: 500px; /* Limita el ancho del contenido para que el parrafo haga salto de linea */
+    max-width: 550px; /* Limita el ancho del contenido para que el parrafo haga salto de linea */
 }
 
 .hero-content h1 {
     font-size: 100px;
-    font-weight: 300; /* Ajusta el grosor de la fuente */
+    font-weight: 400; /* Ajusta el grosor de la fuente */
     letter-spacing: 3px;
     margin-bottom: 20px;
 }
@@ -85,6 +89,12 @@ header {
     font-size: 18px;
     border-radius: 4px;
     cursor: pointer;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.hero-button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-4px);
 }
 
 /*parte de la seccion dance tour*/
@@ -92,7 +102,7 @@ header {
 .dance-tour {
     background-color: var(--Naranja-vibrante);
     color: var(--Blanco);
-    padding: 60px 20px;
+    padding: 60px 20px;/* Agrega espacio arriba y abajo, y un poco a los lados */
     text-align: center;
 }
 
@@ -112,6 +122,13 @@ header {
     max-width: 600px;
     margin: 0 auto;
     text-align: center;
+    line-height: 1.5;
+}
+.dance-tour h3{
+    font-size: 30px;
+    font-weight: 400; /* Ajusta el grosor de la fuente */
+    text-align: center;
+    margin-bottom: 10px;
 }
 
 .cards-container{
@@ -163,6 +180,8 @@ header {
     margin: 0 auto;
     text-align: center;
     margin-bottom: 20px;
+    line-height: 1.5;
+
 }
 
 .pricing-cards-container{
@@ -198,11 +217,32 @@ header {
     text-align: center;
 }
 
-.pricing-info .hero-button{
+.pricing-button{
+    display: inline-block;
+    box-sizing: border-box; /* El padding y el borde se calculan DENTRO del width y height */
     background-color: var(--Gris-oscuro);
     color: var(--Blanco);
+    font-family: Oswald, sans-serif;
     width: 100%;
-    padding: 12px;
-    border: none;
     cursor: pointer;
+    padding: 15px 30px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: transform 0.25s ease, opacity 0.25s ease; /* Transición suave para el efecto hover */
+}
+
+.pricing-button:hover{
+    filter: brightness(1.15); /* Cambia el brillo al pasar el mouse por encima */
+    transform: translateY(-4px);
+}
+
+/*footer*/
+
+.footer{
+    background-color: var(--Naranja-vibrante);
+    color: var(--Blanco);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
 }
